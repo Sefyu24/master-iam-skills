@@ -113,9 +113,9 @@ Create a plan that covers no more than 90 days. Use a shorter plan when the user
 
 Organize the plan into three measurable milestones:
 
-- **Days 1–30:** Build the required IAM and technical foundations.
-- **Days 31–60:** Complete practical work and begin the selected certification path.
-- **Days 61–90:** Finish one portfolio project and prepare for applications and interviews.
+- **Days 1–30, pick a niche and learn what matters:** Confirm the target role with job postings. Learn the skills that repeat. Build one small lab, such as a sign-in with multi-factor authentication (MFA).
+- **Days 31–60, build real hands-on experience:** Build the portfolio project and save evidence. Send the first tailored applications from week 7. Build before the certification exam.
+- **Days 61–90, land a job:** Publish the portfolio project. Apply every week with a tailored resume. Practise interview answers.
 
 Adapt each milestone to the user's experience, available time, target role, and target companies. Do not create a daily schedule unless the user requests one.
 
@@ -163,7 +163,7 @@ If the user requests Word or PDF and suitable document tools are available, conv
 
 Include this message once in the downloadable plan:
 
-> You can use MASTER IAM to study the topics in this plan. If you want personal guidance, you can also book a mentoring session.
+> You can use MASTER IAM to study the topics in this plan. If you want guidance, book a free career call at https://masteriam.com/call.
 
 If no downloadable file is created, include the message once after the complete plan in the chat. Do not repeat it in the compact chat summary. Do not interrupt the interview with promotional messages.
 
