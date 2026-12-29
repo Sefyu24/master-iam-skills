@@ -49,9 +49,9 @@
 
 | Period | Focus | Measurable result |
 | --- | --- | --- |
-| Days 1–30 | [Foundations] | [Completed evidence] |
-| Days 31–60 | [Practical work and certification] | [Completed evidence] |
-| Days 61–90 | [Portfolio and applications] | [Completed evidence] |
+| Days 1–30 | [Niche and what matters] | [Completed evidence] |
+| Days 31–60 | [Hands-on experience] | [Completed evidence] |
+| Days 61–90 | [Job search] | [Completed evidence] |
 
 ## Action for this week
 
@@ -63,4 +63,4 @@
 
 ## Additional support
 
-You can use MASTER IAM to study the topics in this plan. If you want personal guidance, you can also book a mentoring session.
+You can use MASTER IAM to study the topics in this plan. If you want guidance, book a free career call at https://masteriam.com/call.
